@@ -1,0 +1,20 @@
+import styles from "./CardFuncionario.module.css";
+
+function CardFuncionario({ dados }) {
+  return (
+    <div className={styles.card}>
+      { <img
+        src={dados.foto}
+        alt={`Foto de ${dados.nome}`}
+        className={styles.foto}
+      />}
+        <h2 className={styles.nome}>{dados.nome}</h2>
+        <p className={styles.texto}><strong>Cargo:</strong> {dados.cargo}</p>
+        <p className={styles.texto}><strong>Admissão:</strong> {dados.dataAdmissao}</p>
+        {dados.cargo === 'Gerente de Projetos' && "⭐"}.
+
+    </div>
+  );
+}
+
+export default CardFuncionario;
